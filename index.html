@@ -488,18 +488,23 @@ input[name="ch"]{position:absolute;opacity:0;pointer-events:none}
 .g-count{color:var(--muted);font-size:.9rem}
 .guild-sample-note{text-align:center;color:#56688f;font-size:.8rem;margin-top:2.2rem;font-style:italic}
 
-.d4-discord{padding:6rem 2rem;background:var(--purple);color:var(--void)}
-.d4-discord-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:clamp(2rem,5vw,4.5rem)}
-.disc-jester{flex:0 0 auto;width:clamp(130px,15vw,210px);color:var(--void);opacity:.92}
+.d4-discord{padding:6rem 2rem;background:var(--void)}
+.d4-discord-inner{
+  max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:clamp(2rem,5vw,4.5rem);
+  background:linear-gradient(135deg,#2a1333,#140a1c);
+  border:2px solid var(--purple);border-radius:22px;
+  padding:clamp(2.2rem,5vw,3.5rem);
+  box-shadow:var(--shadow-deep),0 0 60px -16px rgba(210,62,255,.35);
+}
+.disc-jester{flex:0 0 auto;width:clamp(130px,15vw,210px);color:var(--purple);filter:drop-shadow(0 0 30px rgba(210,62,255,.4))}
 .disc-text{flex:1;min-width:0;text-align:left}
-.d4-discord h2{font-size:clamp(2rem,4vw,3rem);font-weight:900;margin-bottom:1rem;color:var(--void)}
-.d4-discord .raid-detail{font-family:var(--f-body);font-size:1.15rem;font-weight:600;margin-bottom:1.8rem;opacity:.95;max-width:none}
+.d4-discord h2{font-size:clamp(2rem,4vw,3rem);font-weight:900;margin-bottom:1rem;color:var(--ink)}
+.d4-discord .raid-detail{font-family:var(--f-body);font-size:1.15rem;font-weight:600;margin-bottom:1.8rem;color:var(--glow);max-width:none}
 .d4-discord .discord-cta{
   display:inline-flex;align-items:center;gap:.6em;font-family:var(--f-display);font-size:.86rem;font-weight:700;
-  background:var(--void);color:var(--cyan);padding:.9em 1.8em;border-radius:6px;text-decoration:none;letter-spacing:.02em;
+  background:var(--cyan);color:var(--void);padding:.9em 1.8em;border-radius:6px;text-decoration:none;letter-spacing:.02em;
 }
 .d4-discord .discord-cta svg{width:1.1rem;height:1.1rem}
-.d4-discord .hidden-note{margin-top:1.6rem;font-size:.88rem;font-weight:600;opacity:.95;max-width:36ch}
 
 .d4-promo{padding:3rem 2rem 10rem}
 .promo-card{
